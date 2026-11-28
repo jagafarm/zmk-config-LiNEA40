@@ -15,6 +15,10 @@
 #define SCROLL 5
 #define WIRELESS 6
 
+&mt {
+    flavor = "balanced";
+};
+
 //mouse cursol
 
 &mmv {
@@ -69,11 +73,13 @@
         CenterClick {
             bindings = <&mkp MB3>;
             key-positions = <17 16>;
+            layers = <0 1>;
         };
 
         RightClick {
             bindings = <&mkp MB2>;
             key-positions = <18 17>;
+            layers = <0 1>;
         };
 
         layer4_ESC {
